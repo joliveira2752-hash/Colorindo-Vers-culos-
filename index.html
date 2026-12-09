@@ -8,7 +8,16 @@
 <meta property="og:title" content="Colorindo Versículos – Mais de 70 desenhos cristãos para colorir">
 <meta property="og:description" content="4 kits em PDF + 2 bônus por apenas R$ 9,90. Acesso imediato.">
 <meta property="og:image" content="mockup-colorindo-versiculos.jpg">
-<!-- Pixel do Meta: cole aqui o código do seu pixel -->
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1617277267110947');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Colorindo Versículos',value:9.90,currency:'BRL'});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.cakto.com.br"]');if(a){fbq('track','InitiateCheckout',{value:9.90,currency:'BRL'});}});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1617277267110947&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <style>
@@ -191,5 +200,8 @@ a{color:#B4F42B}a:hover{color:#D4FF6A}
 <span>© 2026 Colorindo Versículos · Produto digital entregue em PDF</span><span>Pagamento processado com segurança pela Cakto</span>
 </footer>
 </div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var q=location.search;if(!q)return;document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){a.href+= (a.href.indexOf('?')>-1?'&':'?')+q.slice(1);});});
+</script>
 </body>
 </html>
